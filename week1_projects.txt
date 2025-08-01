@@ -1,0 +1,80 @@
+🔥 Week 1: Kickstart with Purpose
+🎯 Light Challenge – “What’s My IP?”
+Build a CLI tool in Python that:
+	•	Calls an external API (e.g., https://api.ipify.org?format=json)
+	•	Prints your public IP address to the terminal
+	•	Logs the result with a timestamp to a local file
+Goals:
+	•	Refresh on making HTTP requests (requests module)
+	•	File I/O for logging
+	•	CLI formatting
+Stretch goal: Colorize the output (try colorama)
+
+⸻
+
+⚙️ Medium Project – “TaskMaster: Terminal To-Do App”
+A command-line to-do list manager that lets you:
+	•	Add new tasks
+	•	List tasks (with status)
+	•	Mark tasks as done
+	•	Delete tasks
+
+All tasks should be stored in a local JSON file.
+🎯 Core Features:
+	1.	add "Buy groceries" – adds a new task
+	2.	list – shows all tasks with status
+	3.	done 2 – marks task #2 as completed
+	4.	delete 3 – removes task #3 from the list
+
+Use argparse to handle the commands and arguments.
+
+💾 Storage:
+Use a JSON file like tasks.json:
+[
+  {"task": "Buy groceries", "done": false},
+  {"task": "Write blog post", "done": true}
+]
+
+🎨 Bonus / Stretch Goals:
+	•	Use colorama or rich to color tasks (e.g., green for done, red for pending)
+	•	Add due dates or priorities
+	•	Sort tasks by status or due date
+	•	Export to CSV
+
+🧰 Tools You’ll Use:
+	•	argparse
+	•	json
+	•	colorama (optional)
+	•	Basic file handling
+	•	Your brain, with AI riding shotgun in Cursor
+
+
+🧠 Stretch Concept – “Game Stats from an API”
+
+Use the free RAWG Video Games API to:
+	•	Search for a game
+	•	Show rating, platform, release date, etc.
+	•	Output the results in a cool, terminal-friendly layout
+
+Start here:
+Endpoint: https://api.rawg.io/api/games?key=YOUR_API_KEY&search=elden+ring
+
+Stretch idea: Let the user input a game name from the terminal
+
+Tools:
+	•	requests, argparse, maybe rich for pretty output
+
+⸻
+
+✅ How to Work Through It
+
+You don’t need to do all 3 in one sitting.
+
+Try this:
+	•	Day 1–2: Knock out the IP checker (🎯)
+	•	Day 3–5: Build out the To-Do CLI app (⚙️)
+	•	Weekend: Explore the game API project and get creative (🧠)
+
+Use Cursor to scaffold, ask for improvements, or debug anything. And if you get stuck, I’ll walk you through any part—step by step.
+
+Want a clean starter GitHub README scaffold for all 3? I’ll spin it up.
